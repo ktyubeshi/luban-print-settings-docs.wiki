@@ -22,8 +22,8 @@
 
 ### ブランチについて
 * main ブランチ: 上流のリポジトリとの同期用です。現時点ではこのブランチに日本語化されたファイルは含まれていません。
-* Japanese ブランチ: 正式リリースへの反映を想定したものをコミットしたブランチです。
-* Japanese-Draft ブランチ: 下訳段階(機械翻訳)のものや、実際の画面で確認前のものなど、作業中の翻訳をコミットしたブランチです。少しでも翻訳されているものを適用したい方向けです。
+* [Japanese](https://github.com/ktyubeshi/luban-print-settings-docs/tree/Japanese)ブランチ: 正式リリースに反映することを想定したものをコミットしたブランチです。
+* [Japanese-Draft](https://github.com/ktyubeshi/luban-print-settings-docs/tree/Japanese-Draft)ブランチ: 下訳段階(機械翻訳)のものや、実際の画面で確認前のものなど、作業中の翻訳をコミットしたブランチです。少しでも翻訳されているものを適用したい方向けです。
 
 ## 翻訳を手伝って頂ける方への注意点
 
