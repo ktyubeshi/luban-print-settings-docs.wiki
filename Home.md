@@ -12,7 +12,7 @@
 
 リポジトリの名前と異なり、フォルダ名が "print-parameter-docs" であることに注意してください。
 
-### ドキュメントが表示されない時は
+### 翻訳したドキュメントが表示されない時は
 
 ``
 %UserProfile%\AppData\Roaming\snapmaker-luban\Logs\server.log
